@@ -1,0 +1,25 @@
+{
+  "name": "mcbroken-australia",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI-powered tracker for broken McDonald's ice cream machines in Australia",
+  "scripts": {
+    "dev": "concurrently \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:client": "vite",
+    "dev:server": "node server/index.js",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "vite": "^6.0.7"
+  }
+}
